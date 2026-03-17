@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Leaderboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1 class="h1">Challenge Leaderboard</h1>
+        </header>
+
+        <div class="add-player-container">
+            <input class='first-name-input' type='text' name="firstName" placeholder="First Name" required>
+            <input class='last-name-input' type='text' name="lastName" placeholder="Last Name" required>
+            <input class='country-input' type='text' name="country" placeholder="Country" required>
+            <input class='score-input' type='number' name="playerScore" placeholder="Player Score" required>
+            <button class='add-player-button' type="submit">Add Player</button>
+        </div>
+        <div class="alert-container"></div>
+        <div class="players-container">
+
+        </div>
+        <script src="data.js"></script>
+        <script src="ui.js"></script>
+        <script src="events.js"></script>
+        <script src="main.js"></script>
+      
+        
+    </main>
+</body>
+
+</html>
